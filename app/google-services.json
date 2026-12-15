@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "978280806870",
+    "project_id": "the-invisible-caregiver",
+    "storage_bucket": "the-invisible-caregiver.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978280806870:android:7525448981252c6c2ecc77",
+        "android_client_info": {
+          "package_name": "com.example.caregiver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnVqLABShQ9Ps1SLafEDi0so0B7GzkwjQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
